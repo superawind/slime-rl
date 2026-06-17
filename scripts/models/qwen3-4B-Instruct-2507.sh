@@ -1,0 +1,1 @@
+MODEL_ARGS_ROTARY_BASE=5000000 source /datas/zxd/slime/scripts/models/qwen3-4B.sh
